@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohammed RABEEH MP</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #2f4858;
+      --secondary: #5eaaa8;
+      --background: #f9f9f9;
+      --text: #1a1a1a;
+      --accent: #e0c097;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background: var(--background);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    header {
+      background: linear-gradient(to right, #2f4858cc, #5eaaa8cc), url('https://www.transparenttextures.com/patterns/asfalt-light.png');
+      background-blend-mode: overlay;
+      color: white;
+      text-align: center;
+      padding: 100px 20px 80px;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.3rem;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    .section {
+      margin-bottom: 50px;
+    }
+
+    .section h2 {
+      font-size: 1.8rem;
+      margin-bottom: 15px;
+      border-left: 5px solid var(--secondary);
+      padding-left: 12px;
+    }
+
+    .section p {
+      font-size: 1rem;
+      margin-bottom: 15px;
+    }
+
+    .quote {
+      font-style: italic;
+      color: var(--primary);
+      border-left: 4px solid var(--accent);
+      padding-left: 15px;
+      background: #fffbe6;
+      border-radius: 5px;
+      padding: 15px;
+    }
+
+    .contact-box {
+      background: #eaf4f4;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .contact-box p {
+      margin-bottom: 10px;
+    }
+
+    .contact-box a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .social-buttons a {
+      display: inline-block;
+      margin: 10px 10px 0 0;
+      padding: 10px 20px;
+      background: var(--secondary);
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.3s ease;
+    }
+
+    .social-buttons a:hover {
+      background: var(--primary);
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #2f4858;
+      color: #ccc;
+      font-size: 0.9rem;
+    }
+
+    #scrollTopBtn {
+      position: fixed;
+      bottom: 30px;
+      right: 30px;
+      background: var(--secondary);
+      color: white;
+      border: none;
+      border-radius: 50%;
+      width: 45px;
+      height: 45px;
+      font-size: 20px;
+      cursor: pointer;
+      display: none;
+      box-shadow: 0 0 10px rgba(0,0,0,0.2);
+      transition: background 0.3s ease;
+    }
+
+    #scrollTopBtn:hover {
+      background: var(--primary);
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2.2rem;
+      }
+      .section h2 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Mohammed RABEEH MP</h1>
+    <p>Accountant | Research Institute, IGNOU | Islamic Scholar</p>
+  </header>
+
+  <div class="container">
+
+    <div class="section" id="about">
+      <h2>About Me</h2>
+      <p>
+        I am an Accountant at a reputed Research Institute under IGNOU. With years of experience in financial reporting, analysis, and compliance, my role contributes to academic and research integrity through accurate fiscal management.
+      </p>
+      <p>
+        Parallel to my profession, I engage in Islamic scholarship. I have studied classical Islamic texts and regularly share insights on Fiqh, Hadith, and the ethical foundations of Islamic economics.
+      </p>
+      <p>
+        My life’s focus is to balance the responsibilities of Dunya with the obligations of Deen, through sincerity, excellence, and service to society.
+      </p>
+    </div>
+
+    <div class="section" id="quote">
+      <h2>Quote</h2>
+      <p class="quote">“Seek knowledge from the cradle to the grave.” — Prophet Muhammad ﷺ</p>
+    </div>
+
+    <div class="section" id="contact">
+      <h2>Contact</h2>
+      <div class="contact-box">
+        <p><strong>Phone:</strong> <a href="tel:+919074300268">+91 9074300268</a></p>
+        <p><strong>Instagram:</strong> <a href="https://www.instagram.com/m.rrabeehh?igsh=Y2M3MXVhbzJtc3Ux" target="_blank">@m.rrabeehh</a></p>
+        <div class="social-buttons">
+          <a href="https://wa.me/919074300268" target="_blank">WhatsApp Me</a>
+          <a href="https://www.instagram.com/m.rrabeehh?igsh=Y2M3MXVhbzJtc3Ux" target="_blank">Visit Instagram</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="section" id="mission">
+      <h2>Mission & Values</h2>
+      <p>
+        My mission is to uphold trust and accuracy in professional financial work while remaining grounded in the values of Islam. I strive to apply spiritual ethics in every aspect of my life — from balancing ledgers to interpreting sacred texts.
+      </p>
+      <p>
+        I believe that knowledge is a form of worship, and both secular and sacred sciences can lead one to a life of benefit and barakah.
+      </p>
+    </div>
+
+  </div>
+
+  <footer>
+    &copy; 2025 Mohammed RABEEH MP. All rights reserved.
+  </footer>
+
+  <button id="scrollTopBtn" title="Go to top">↑</button>
+
+  <script>
+    console.log("Website loaded for Mohammed RABEEH MP - Ready for future features.");
+
+    const scrollTopBtn = document.getElementById("scrollTopBtn");
+
+    window.onscroll = function () {
+      if (document.body.scrollTop > 300 || document.documentElement.scrollTop > 300) {
+        scrollTopBtn.style.display = "block";
+      } else {
+        scrollTopBtn.style.display = "none";
+      }
+    };
+
+    scrollTopBtn.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  </script>
+
+</body>
+  </html>
